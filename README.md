@@ -39,5 +39,9 @@ We believe technology should not only be intelligent, but also inclusive.
 Our vision is to explore and develop AI solutions that help create a more accessible world.
 
 ---
+## 🔗 Explore the Project
 
+[View AI Visual Assistant on GitHub](https://github.com/Zahra2026c/AI-Visual-Assistant)
+
+[Explore the Project Demo](https://lnkd.in/dEus_4BF)
 Developed with passion for AI, innovation, and accessibility.
