@@ -1,0 +1,12 @@
+# Gradio comes from sdk_version in README.md. torch is pinned to a ZeroGPU-supported
+# release so openai-whisper does not pull an unsupported latest torch.
+torch==2.8.0
+torchvision==0.23.0
+spaces
+transformers>=4.57.0,<5
+accelerate>=1.0
+edge-tts>=7.0
+openai-whisper
+pytesseract>=0.3.13
+Pillow>=10
+requests>=2.31
